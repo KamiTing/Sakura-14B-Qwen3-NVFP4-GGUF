@@ -1,0 +1,4 @@
+*.cmd text eol=crlf
+*.py text eol=lf
+sakura_tw/vendor/* -text
+SHA256SUMS-TW -text
